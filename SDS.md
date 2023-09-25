@@ -137,11 +137,27 @@ Preconditions: Customer is logged in. Postconditions: The customer views their c
 * Preconditions: Customer completes the purchase.
 * Postconditions: Order confirmation emails are sent to customers.
 
+#  Use Case Diagram
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/use%20case%20diagram.png)
+
+# Class Diagram
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/class%20diagram%20for%20project%20.png)
 
 
+# Sequence diagram 
 
+**Madiha Jarrin(2022223642)**
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/sequence%20diagram%20Madiha%20.png)
+**Mohammad Nibir Islam(2012975042)**
+
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/nibir.png)
+
+**Alif Laila(2011818642)**
+
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/alif.jpg)
+
+**Name: [Arpita Saha 2011633642**
+https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/arpita.jpg
 
 
 
