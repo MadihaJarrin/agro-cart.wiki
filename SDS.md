@@ -148,6 +148,7 @@ Preconditions: Customer is logged in. Postconditions: The customer views their c
 
 **Madiha Jarrin(2022223642)**
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/sequence%20diagram%20Madiha%20.png)
+
 **Mohammad Nibir Islam(2012975042)**
 
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/nibir.png)
@@ -157,8 +158,7 @@ Preconditions: Customer is logged in. Postconditions: The customer views their c
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/alif.jpg)
 
 **Name: [Arpita Saha 2011633642**
-https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/arpita.jpg
-
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/arpita.jpg)
 
 
 
