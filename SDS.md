@@ -141,4 +141,12 @@ Preconditions: Customer is logged in. Postconditions: The customer views their c
 
 
 
+https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/sequence%20diagram%20Madiha%20.png
+
+
+
+
+
+
+
 
