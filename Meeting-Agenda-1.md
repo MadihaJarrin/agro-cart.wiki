@@ -1,9 +1,13 @@
 # Meeting Agenda 1 
+***
+
 
 **Date/Location: 16-Aug-2023, Google Meet**
  
 ## Information Updates/Reminders 
 ============================= 
+***
+
 
 * The next 6-8 weeks, we are going to work on a project Agrocart. 
 
@@ -12,18 +16,34 @@
 
 ## Decisions Needed 
 ================ 
+***
+
 
  
 * Decision about the programming language that the we will use in the project. 
 So, We decided to use javaScript mainly. 
 
 * Decision about the frameworks (for implementation purposes) that the we will use in the project. 
-  As a framework, we are going to use React JS since we will use JS. 
+  As a framework, we are going to use React JS since we will use JS.
+
+**we will use this Technology:** 
+
+* Frontend: React (JavaScript library), Tailwind (CSS framework) 
+
+* Backend: Node js, Express js  
+
+* Database: MongoDB 
+
+* Authentication: Firebase 
+
+* Deployment: Heroku, Netlify 
  
  
 
 ## General Items 
 ============= 
+***
+
  
 
 * Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided. Someone needs to create and invite other team members. 
