@@ -4,3 +4,9 @@
 ## Categories/Products Page 
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/category%20ad.png)
 
+## Sign-in Page 
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/signin%20AD.png)
+
+## Sign-up Page
+https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/signup%20AD.png
+
