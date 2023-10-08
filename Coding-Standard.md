@@ -174,7 +174,8 @@ Choose either single quotes or double quotes for string literals and stick with 
 consistently.
 
 4. Variable and Function Naming:
-Use meaningful, descriptive names for variables and functions. Follow naming conventions like 
+Use meaningful, descriptive names for variables and functions. 
+Follow naming conventions like 
 camelCase for variables and functions.
 
 5. Constants: 
