@@ -1,4 +1,4 @@
-                                        **HTML Coding Standards**
+     **HTML Coding Standards**
 
 1. Indentation and Formatting:
  - Use a consistent indentation style, such as 2 or 4 spaces per level.
