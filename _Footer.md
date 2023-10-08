@@ -1,4 +1,4 @@
-                                        Coding Standards
+                               
 
 
 The Pdf of Coding Standards is givenn below:
