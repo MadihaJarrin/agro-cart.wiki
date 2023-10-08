@@ -158,9 +158,11 @@ Example:
 
 ****Java Script Coding Standards****
 
+
 1. Indentation: 
 
 • Use consistent indentation (usually 2 or 4 spaces) to make your code more readable.
+
 • Use another separate line for each statement or declaration.
 
 2. Use Semicolons: 
