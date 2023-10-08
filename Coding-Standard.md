@@ -179,7 +179,7 @@ Follow naming conventions like
 camelCase for variables and functions.
 
 5. Constants: 
-Use uppercase letters and underscores for constant values. For example: const MAX_COUNT = 10;
+Use uppercase letters and underscores for constant values. For example: const MAX_COUNT = 25;
 
 6. Declare Variables Properly: 
 Use let or const to declare variables, and avoid using var.
