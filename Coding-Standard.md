@@ -218,3 +218,9 @@ variable declarations and template literals.
 
 19. Use Promises or Async/Awai: 
  Use Promises or Async/Await for asynchronous operations instead of callbacks when applicable
+
+
+The PDF of Coding Standards is given below:
+
+[Coding Standards.pdf](https://github.com/MadihaJarrin/agro-cart/files/12841621/Coding.Standards.pdf)
+
