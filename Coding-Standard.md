@@ -56,7 +56,8 @@ necessary.
 - Design web pages to be responsive by using media queries and flexible layouts.
 
 
-**Css Coding Standards**
+
+****Css Coding Standards****
 
 1. Property and Value Formatting:
  - Use lowercase for all property names and values (e.g., `font-size`, `color`, `margin`, `auto`).
@@ -153,7 +154,8 @@ Example:
  - Consider using CSS preprocessors like Sass or LESS for improved organization.
 
 
-**Java Script Coding Standards**
+
+****Java Script Coding Standards****
 
 1. Indentation: 
 • Use consistent indentation (usually 2 or 4 spaces) to make your code more readable.
