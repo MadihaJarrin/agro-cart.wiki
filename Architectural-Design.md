@@ -30,7 +30,7 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 * It keeps track of users account, what customers bought and more.
 * It's very secure, and it helps us make smart decisions.
 
-# Client Side Component 
+# Client-Side Component 
 ***
 
 ## Frontend 
@@ -50,9 +50,9 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 * * Conduct frontend testing and performance optimization.
 * * Utilize Tailwind CSS for styling and layout.
 
- # Backend Side Component 
+  # Server-Side Component 
 ***
-
+## Backend
  ### Technologies: 
 * NodeJs(ExpressJs) -> Express is a backend framework for Node. js,
 
