@@ -25,6 +25,8 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 * It keeps track of users account, what customers bought and more.
 * It's very secure, and it helps us make smart decisions.
 
+Client Side Component 
+
 
 
 
