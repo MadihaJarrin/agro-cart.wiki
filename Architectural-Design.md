@@ -77,6 +77,9 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 * * Optimize database performance.
 * * Regular maintenance.
 
+# Conclusion 
+Ultimately, AgroCart employs a three-tier architectural pattern to offer users direct access to fresh farm produce. It's user-friendly, secure, and dedicated to providing customers with the best agricultural products.
+
 
 
 
