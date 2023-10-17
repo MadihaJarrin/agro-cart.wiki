@@ -1,8 +1,12 @@
 
 # Introduction 
+***
+
 AgroCart is an e-commerce platform revolutionizing the way people access fresh agricultural products. Our platform is based on the **three-tier architectural design pattern**, it connects farmers and customers easily. This architectural design prioritizes scalability, maintainability, and security. Also delivering a seamless shopping experience for customers while giving farmers the tools they need for online account management.
 
 # Architectural Overview 
+***
+
 Our platform mainly follows a three-tier architectural pattern to ensure scalability, maintainability, and security. The presentation layer offers a user-friendly interface, the application layer handles business logic and transactions, and the data storage layer ensures data reliability and security.
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/Screenshot_143.png)
 
@@ -27,6 +31,8 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 * It's very secure, and it helps us make smart decisions.
 
 # Client Side Component 
+***
+
 ## Frontend 
  ### Technologies: 
  * JavaScript(React JS) -> React is a frontend library
@@ -44,7 +50,9 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 * * Conduct frontend testing and performance optimization.
 * * Utilize Tailwind CSS for styling and layout.
 
-## Backend 
+## Backend Side Component 
+***
+
  ### Technologies: 
 * NodeJs(ExpressJs) -> Express is a backend framework for Node. js,
 
@@ -63,7 +71,9 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 * * Conduct comprehensive backend testing.
 * * Plan for scalability and load balancing.
 
-## Database 
+## Database Side Component 
+***
+
   ### Technologies:
 * MongoDB
 
@@ -78,6 +88,8 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 * * Regular maintenance.
 
 # Conclusion 
+***
+
 Ultimately, AgroCart employs a three-tier architectural pattern to offer users direct access to fresh farm produce. It's user-friendly, secure, and dedicated to providing customers with the best agricultural products.
 
 
