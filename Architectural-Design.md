@@ -12,9 +12,9 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 
 ## 1.Presentation Layer:
 * The presentation layer is the top tier and serves as the user interface of the AgroCart platform.
-* It is responsible for handling user interactions, displaying product catalogs, facilitating user registration and login, managing shopping cart functionality, and processing orders.
-* This layer is designed to be mobile-responsive, ensuring a continuous experience for customers who access the platform from various devices.
-* It utilizes modern web technologies and frameworks to create an intuitive and user-friendly interface.
+* It is responsible for handling user interactions, displaying product, managing shopping cart functionality, and processing orders.
+* This layer is designed to be responsive, access the platform from various devices.
+* It utilizes modern web technologies and frameworks to create user-friendly interface.
 * Security measures, including user authentication and authorization, are implemented to protect customer data and transactions.
 * Real-time features, such as order tracking and notifications, provide dynamic and engaging user experiences.
 
