@@ -50,7 +50,7 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 * * Conduct frontend testing and performance optimization.
 * * Utilize Tailwind CSS for styling and layout.
 
-## Backend Side Component 
+ # Backend Side Component 
 ***
 
  ### Technologies: 
@@ -71,7 +71,7 @@ Our platform mainly follows a three-tier architectural pattern to ensure scalabi
 * * Conduct comprehensive backend testing.
 * * Plan for scalability and load balancing.
 
-## Database Side Component 
+ # Database Side Component 
 ***
 
   ### Technologies:
