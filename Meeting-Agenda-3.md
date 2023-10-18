@@ -14,7 +14,9 @@
 
 * We’ve completed the SDS by 8th October and demonstrated the progress of the project by 9th October. 
 
-* We’re going to work on the Architectural Design of our project, Project testing tools and will work on some modification of the UI details.  
+* We’re going to work on the Architectural Design of our project, Project testing tools and will work on some modification of the UI details.
+
+* We’re going to work on the frontend design of the Homepage, Authentication page & Categories page of our project
 
  
 
@@ -40,4 +42,4 @@
 
 * Each member should give their opinion on different Architectural Design Patterns.  
 
-* Each member should come up with their own idea to improve the UI design of the project.   
+* Each member should come up with their own idea to improve the UI design of the project. 
