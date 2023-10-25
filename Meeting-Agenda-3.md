@@ -31,7 +31,7 @@
 
 * Decision about the Testing Tool that we’ll use in this project.  
 * HomePage, Categories page and About/Contact page.
-* products Data need to load from MOngoDB database
+* products Data need to load from MongoDB database
 * Authentication with firebase.
 
 
