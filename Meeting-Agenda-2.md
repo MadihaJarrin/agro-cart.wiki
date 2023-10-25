@@ -1,6 +1,6 @@
 # Meeting Agenda 2 
 
-**Date/Location: 16-Oct-2023, Google Meet**
+**Date/Location: 16-Sept-2023, Google Meet**
 
  
 
