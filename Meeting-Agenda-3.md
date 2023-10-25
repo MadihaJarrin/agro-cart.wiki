@@ -30,6 +30,10 @@
 * Decision about the Architectural Design that we’re going to use for our project. 
 
 * Decision about the Testing Tool that we’ll use in this project.  
+* HomePage, Categories page and About/Contact page.
+* products Data need to load from MOngoDB database
+* Authentication with firebase.
+
 
  
 
