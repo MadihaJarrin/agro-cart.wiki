@@ -1,9 +1,9 @@
 # Required Tools
 
 ## Frontend: 
-Javascript(ReactJs)
-CSS(Tailwind & DaisyUi)
-**Authentication:**
+* Javascript(ReactJs)
+* CSS(Tailwind & DaisyUi)
+* **Authentication:**
 Firebase
 
 ## Backend: 
