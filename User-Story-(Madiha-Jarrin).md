@@ -1,5 +1,5 @@
 # User Story: Order Product Page
-As a Customer, I want to order products on the AgroCart e-commerce website so that I can easily add my product to the cart and purchase the agricultural supplies I need. 
+As a Customer, I want to order products on the AgroCart E-commerce website so that I can easily add my product to the cart and purchase the agricultural supplies I need. 
 
 ## Criteria:
 
