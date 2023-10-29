@@ -1,4 +1,4 @@
-## Landing Page 
+## Home Page 
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/Landing%20AD.png)
 
 ## Categories/Products Page 
