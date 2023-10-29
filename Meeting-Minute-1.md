@@ -27,7 +27,9 @@ Meeting Minute 1
 
  •Arpita Saha
 
-Decisions:
+### **Decisions:**
+***
+
 
  •Decided to use Java script as our project’s programming language.
  
