@@ -1,4 +1,4 @@
-# Admin Feature for Managing User Information User Story: 
+# Admin Feature for Managing User Information: 
 
 As a website administrator for our online platform, I need an admin feature that allows me to manage user information and make necessary updates efficiently, so I can provide a seamless and secure experience for our users
  
