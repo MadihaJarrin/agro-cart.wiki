@@ -15,6 +15,8 @@ As a Customer, I want to order products on the AgroCart e-commerce website so th
 
 * If I choose to sign up as a new user, I should be directed to the sign-up page, where I can provide my necessary details to create an account. After successfully signing up, I should be redirected back to the "Order Product" page with the selected product now added to my cart.
 
+* When i added a product, i can also see the total number of my product items on the top of the navbar where the cart icon exist. 
+
 
 
 
