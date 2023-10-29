@@ -9,8 +9,8 @@ Unit testing is a software testing technique in which individual components or u
 ## Jest
 As I use JavaScript, which is a functional programming language, so for each function test of this language is called testing for my project, along with the built-in assert library or libraries like Chai for assertions.
 
-## **Function for fetching my categories that data comes from mongodb database.**
-### Here, I'm testing two scenarios: 
+## **Function for fetching my cart that data comes from mongodb database.**
+### Here, I'm testing two scenarios for Cart page: 
 one where the user is not authenticated (empty cart) and one where the user is authenticated (user's cart data is returned). We're using Jest's mocking capabilities to mock the behavior of useContext and useQuery to simulate different scenarios.
 
     `// Mock to return the user & loading values`
@@ -38,9 +38,11 @@ one where the user is not authenticated (empty cart) and one where the user is a
     `expect(result.current[0]).toEqual(mockCartData);`
     `expect(typeof result.current[1]).toBe("function");`
 
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/useCart.png)
+
 
 ## **Function for fetching my categories that data comes from mongodb database.**
-## I'm testing two scenarios: 
+## I'm testing two scenarios for Categories Page: 
 * one where the data is successfully fetched (loading is set to false, and the list of categories is returned) 
 * and another where the data fetching fails (loading is set to true, and an empty list is returned). We use Jest's mocking capabilities to mock the fetch function and control its behavior during testing.
 
@@ -60,6 +62,7 @@ one where the user is not authenticated (empty cart) and one where the user is a
     `expect(result.current[0]).toEqual([]);`
     `expect(result.current[1]).toBe(true);`
 
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/usecategories.png)
 
 
 
