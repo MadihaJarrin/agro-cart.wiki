@@ -26,7 +26,7 @@ Meeting Agenda 4
 
 * Decision about payment gateway system
 * Decision about the unit testing tool that we’re going to use for our project. 
-* Merge Our project from github.
+* Merged all the codes and images and uploaded everything to GitHub
 
 
  
