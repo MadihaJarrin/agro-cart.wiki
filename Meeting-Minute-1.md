@@ -1,6 +1,8 @@
 Meeting Minute 1
 
   ###  Date and Location
+***
+
   
   16-Aug-23/ Google Meet
     
@@ -8,8 +10,11 @@ Meeting Minute 1
   
   End Time:   11:20 pm
 
-     Attendees:
- •Mohammad Nibir Islam
+      **### Attendees**
+***
+
+ 
+•Mohammad Nibir Islam
  
 •Madiha Jarrin
 
