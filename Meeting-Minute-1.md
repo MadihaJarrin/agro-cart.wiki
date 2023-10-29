@@ -1,15 +1,19 @@
 Meeting Minute 1
 
-  ** Date and Location**
+   Date and Location
     16-Aug-23/ Google Meet
     Start Time: 10:00 pm
     End Time:   11:20 pm
 
-    ** Attendees**:
+     Attendees:
  •Mohammad Nibir Islam
- •Madiha Jarrin
+ 
+•Madiha Jarrin
+
  •Nahian Anowar
+
  •Alif Laila
+
  •Arpita Saha
 
 Decisions:
