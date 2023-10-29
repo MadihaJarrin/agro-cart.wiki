@@ -7,5 +7,15 @@ Unit testing is a software testing technique in which individual components or u
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/unit%20testing.png)
 
 ## Jest
-As I use JavaScript, which is a functional programming language, so for each function test of this language is called testing for my project, along with the built-in assert library or libraries like Chai for assertions. 
+As I use JavaScript, which is a functional programming language, so for each function test of this language is called testing for my project, along with the built-in assert library or libraries like Chai for assertions.
+
+**Function for fetching my categories that data comes from mongodb database.**
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/usecategories.png)
+
+**Function for fetching my categories that data comes from mongodb database.**
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/useCart.png)
+
+
+
+
 
