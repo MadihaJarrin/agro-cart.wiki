@@ -15,3 +15,7 @@ As a website administrator for our online platform, I need an admin feature that
 • User Support: In case of user inquiries or assistance requests, I can easily navigate the admin feature and provide timely support. 
 
 • Security and Data Protection: The admin feature ensures the security and protection of user data, including compliance with data privacy regulations.
+
+# Admin Feature for setting the price of the product and viewing user comments 
+***
+
