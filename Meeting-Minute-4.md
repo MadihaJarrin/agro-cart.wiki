@@ -1,7 +1,7 @@
 Meeting Minute 4
 
 ## Date & Location
-17-Oct-23 / Google Meet
+16-Nov-23 / Google Meet
 
 Start Time: 11:30 pm
 
@@ -23,9 +23,9 @@ End Time: 12:35 am
 
 Development | Allocated Members | Deadline
 -- | -- | --
-Categories pages | Nahian Anowar | 24-Oct-2023
-Admin Panel | Nibir Islam | 24-Oct-2023
-My cart page(Shopping Cart) | Madiha Jarrin | 24-Oct-2023
+Categories pages | Nahian Anowar | 24-Nov-2023
+Admin Panel | Nibir Islam | 24-Nov-2023
+My cart page(Shopping Cart) | Madiha Jarrin | 24-Nov-2023
 
 <!--EndFragment-->
 </body>
