@@ -19,3 +19,11 @@ As a website administrator for our online platform, I need an admin feature that
 # Admin Feature for setting the price of the product and viewing user comments 
 ***
 
+• Setting price for the product: After analyzing the price of the product, the admin will be able to set the price of the product. This will reduce the tendency of farmers to set higher prices according to their will.
+
+• Comment Box: Here users will provide their valuable comments which will later be used to assess the service quality.
+
+
+## Conclusion
+
+By implementing this admin feature, the admin will be equipped to efficiently manage user information, assist users with their profiles, and ensure the security and privacy of our platform. This will contribute to a positive user experience, maintaining trust and confidence in our online community. Moreover, the quality of the service will improve a lot if users' comments can be read and taken into consideration. So the comment section will provide an important part in the overall service
