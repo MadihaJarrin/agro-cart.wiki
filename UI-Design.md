@@ -13,3 +13,10 @@
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/signup%20AD.png)
 ## Reviews page
 ![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/reviews%20AD.png)
+## Order Page
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/orderpage.png)
+
+## My Cart Page
+![](https://github.com/MadihaJarrin/agro-cart/blob/main/wiki_images/mycart.png)
+
+
