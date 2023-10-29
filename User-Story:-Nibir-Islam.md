@@ -2,6 +2,7 @@
 
 As a website administrator for our online platform, I need an admin feature that allows me to manage user information and make necessary updates efficiently, so I can provide a seamless and secure experience for our users
  
+# Criteria:
 
 •User Information Management: I can access a user-friendly dashboard designed for managing user information. - The dashboard provides a list of all registered users, sortable and searchable for quick access. - I can view detailed user profiles, including their contact information, profile pictures, and privacy settings.
 
