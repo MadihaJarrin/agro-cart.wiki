@@ -18,5 +18,23 @@ As a Customer, I want to order products on the AgroCart e-commerce website so th
 * When i added a product, i can also see the total number of my product items on the top of the navbar where the cart icon exist. 
 
 
+# User Story: My Cart
+As a Customer, I want to review and manage the items in my cart on the AgroCart e-commerce website to ensure accurate and convenient order processing.
+
+## Criteria:
+* When I access the "Cart" page, I should see a clear and organized list of the products I've added to my cart. Each product in the cart should display its name, price, image for easy identification.
+
+I should have the ability to easily adjust the quantity of each product in my cart. This includes the option to increase, decrease, or remove items from the cart. The system should recalculate the order total dynamically as I make these changes.
+
+If the quantity of a product in my cart exceeds the available stock, the system should display a clear message indicating that the quantity is not available.
+
+The system should display the total cost of all the products in my cart, including any applicable taxes, fees, and the order subtotal.
+
+I can proceed to the checkout process directly from the cart, where I need to provide shipping information, payment details, and any special instructions or comments for my order.
+
+The system should validate my shipping and payment information, highlighting any errors or missing fields. It should also display a summary of my order before finalizing the purchase.
+
+I should be able to continue shopping and return to the "Order Product" page to add more items to my cart without losing the products already in my cart.
+
 
 
